@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sreenand Kunna | Portfolio</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo">SK.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon dark-icon"></i>
+                <i class="fas fa-sun light-icon"></i>
+            </div>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <h1 class="animate-on-scroll">Hi, I'm <span class="highlight">SAM</span></h1>
+            <h2 class="animate-on-scroll" style="transition-delay: 0.1s;">Computer Science Student | Aspiring Software Developer</h2>
+            <p class="tagline animate-on-scroll" style="transition-delay: 0.2s;">"Passionate about coding, databases, and data technologies."</p>
+            <div class="hero-btns animate-on-scroll" style="transition-delay: 0.3s;">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">About Me</h2>
+            <div class="about-content">
+                <div class="about-image-wrapper animate-on-scroll">
+                    <img src="tj.jpg" alt="Sreenand Kunna" class="about-image">
+                    <div class="image-backdrop"></div>
+                </div>
+                <div class="about-text animate-on-scroll" style="transition-delay: 0.2s;">
+                    <p>Hello! I'm Sreenand, a dedicated computer science student with a strong interest in programming, database management, and data engineering. I love translating complex problems into efficient, elegant code and building scalable data solutions.</p>
+                    <p>My academic path has equipped me with a solid foundation in algorithms, data structures, and database principles. I'm constantly eager to explore new technologies and refine my craft.</p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-code"></i>
+                            <span>Programming: C, Python</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-database"></i>
+                            <span>Databases: SQL, MySQL</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-server"></i>
+                            <span>Data Tech: Spark SQL</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Web Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills" style="background-color: var(--surface-color);">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category animate-on-scroll">
+                    <h3>Programming</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">C</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category animate-on-scroll" style="transition-delay: 0.1s;">
+                    <h3>Databases & Data Engineering</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">MySQL</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Oracle SQL</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Apache Spark & DataFrames</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 70%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-on-scroll" style="transition-delay: 0.2s;">
+                    <h3>Web Development</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML & CSS</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card animate-on-scroll">
+                    <div class="project-content">
+                        <h3>Spark SQL DataFrame Operations</h3>
+                        <p>Developed robust data processing pipelines using Apache Spark. Implemented complex transformations and aggregations on large datasets using Spark DataFrames.</p>
+                        <div class="project-tags">
+                            <span>Apache Spark</span>
+                            <span>Python</span>
+                            <span>DataFrames</span>
+                        </div>
+                        <a href="https://github.com/placeholder" target="_blank" class="project-link"><i class="fab fa-github"></i> View Repository</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="project-content">
+                        <h3>Student Result Database</h3>
+                        <p>Designed and implemented a comprehensive relational database schema using PL/SQL to manage student records, grades, and academic results efficiently with complex queries.</p>
+                        <div class="project-tags">
+                            <span>PL/SQL</span>
+                            <span>Oracle</span>
+                            <span>Relational DB</span>
+                        </div>
+                        <a href="https://github.com/placeholder" target="_blank" class="project-link"><i class="fab fa-github"></i> View Repository</a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="project-content">
+                        <h3>ETL Data Processing</h3>
+                        <p>Built an Extract, Transform, Load (ETL) pipeline using MySQL and Python. Automated the extraction of raw data, applied transformations, and loaded cleanly structured data.</p>
+                        <div class="project-tags">
+                            <span>MySQL</span>
+                            <span>Python</span>
+                            <span>ETL</span>
+                        </div>
+                        <a href="https://github.com/placeholder" target="_blank" class="project-link"><i class="fab fa-github"></i> View Repository</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education" style="background-color: var(--surface-color);">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor's Degree in Computer Science and design</h3>
+                        <p class="timeline-date">Present</p>
+                        <p>Currently pursuing a comprehensive curriculum focused on software engineering, data structures, algorithms, and advanced database systems. Actively participating in technical lab projects applying C programming, Spark, and SQL methodologies to real-world problems.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info animate-on-scroll">
+                    <h3>Let's Connect</h3>
+                    <p>I'm currently looking for new opportunities, internships, and exciting projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>sam@example.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location, India</span>
+                        </div>
+                    </div>
+                    <div class="social-links mt-4">
+                        <a href="https://github.com/placeholder" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/placeholder" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:sreenand.kunna@example.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form animate-on-scroll" style="transition-delay: 0.2s;" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder="Your Name">
+                        <label for="name">Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder="Your Email">
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" required placeholder="Your Message" rows="5"></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">SK.</div>
+            <p>&copy; 2026sam. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/placeholder" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/placeholder" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
